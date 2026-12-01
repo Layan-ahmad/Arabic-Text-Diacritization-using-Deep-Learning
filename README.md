@@ -1,0 +1,1 @@
+# Arabic-Text-Diacritization-using-Deep-Learning
